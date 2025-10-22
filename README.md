@@ -45,7 +45,7 @@ customer-shopping-behavior/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/customer-shopping-behavior.git
+git clone https://github.com/gauthamt1008/customer-shopping-behavior.git
 cd customer-shopping-behavior
 ```
 
